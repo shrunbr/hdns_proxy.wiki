@@ -31,8 +31,9 @@ YOURDOMAIN.COM {
 4. Copy the `docker-compose.yml` file into a directory in your home folder
 5. Create a `config.yaml` file within the same directory as your `docker-compose.yml` file, copy the contents from the [pre-build config file](https://github.com/shrunbr/hdns_proxy/blob/master/config_example.yaml) and edit accordingly
 6. Under `services:hdns_proxy:volumes` replace `<PATH_TO_CONFIG>` with the path to the new `config.yaml` file
-7. Inside the directory where `docker-compose.yml` lives, run `docker-compose up -d`
-8. Ensure that the containers are running `docker ps -a`
+7. Run `docker network create web`
+8. Inside the directory where `docker-compose.yml` lives, run `docker-compose up -d`
+9. Ensure that the containers are running `docker ps -a`
 
 ## Running hdns_proxy with Caddy & Cloudflare
 
@@ -74,8 +75,9 @@ YOURDOMAIN.COM {
 9. Replace `YOUREMAIL` with your email address, `CLOUDFLARE_API_TOKEN` with the token we generated at Step 1, `YOURDOMAIN.COM` with your domain
 10. Create a `config.yaml` file within the same directory as your `docker-compose.yml` file, copy the contents from the [pre-build config file](https://github.com/shrunbr/hdns_proxy/blob/master/config_example.yaml) and edit accordingly
 11. Under `services:hdns_proxy:volumes` replace `<PATH_TO_CONFIG>` with the path to the new `config.yaml` file
-12. Run `docker-compose up -d` from the directory where `docker-compose.yml` lives
-13. Ensure the containers are running `docker ps -a`
+12. Run `docker network create web`
+13. Run `docker-compose up -d` from the directory where `docker-compose.yml` lives
+14. Ensure the containers are running `docker ps -a`
 
 ## Nested Subdomains
 
